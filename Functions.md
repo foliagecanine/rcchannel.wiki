@@ -78,6 +78,7 @@ int deadZoneValue              : The value that will be outputted if the data is
                                  Note that the dead zone is applied AFTER the data is mapped using mapLow, mapHigh, minMap, and maxMap and only if
                                  mapping is enabled.
 ```
+</p>
 </details>
 <details>
 <summary>disableMap: Disable mapping.</summary>
@@ -118,7 +119,7 @@ pwmInterrupt : 0 parameters
 See the [Home Page](Home) or the Arduino examples for how to use pwmInterrupt().
 <details>
 <summary>getDataFromRC: wait for and get a mapped and dead-zoned value from the RC receiver</summary>
-</p>
+<p>
 
 ```C++
 int getDataFromRC();

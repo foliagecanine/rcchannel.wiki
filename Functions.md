@@ -104,7 +104,7 @@ disableDeadZone : 0 parameters
 </p>
 </details>
 <details>
-<summary>pwmInterrupt: interrupt function for reading the RC data. See the [Home Page](Home) or the Arduino examples for how to use this.</summary>
+<summary>pwmInterrupt: interrupt function for reading the RC data.</summary>
 <p>
 
 ```C++
@@ -115,6 +115,7 @@ pwmInterrupt : 0 parameters
 ```
 </p>
 </details>
+See the [Home Page](Home) or the Arduino examples for how to use pwmInterrupt().
 <details>
 <summary>getDataFromRC: wait for and get a mapped and dead-zoned value from the RC receiver</summary>
 </p>

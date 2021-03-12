@@ -116,7 +116,9 @@ pwmInterrupt : 0 parameters
 ```
 </p>
 </details>
+
 See the [Home Page](Home) or the Arduino examples for how to use pwmInterrupt().
+
 <details>
 <summary>getDataFromRC: wait for and get a mapped and dead-zoned value from the RC receiver</summary>
 <p>

@@ -33,7 +33,7 @@ The first parameter it takes is the pin which the Signal is connected to.
 The second parameter is the function that calls the RCChannel pointer's pwmInterrupt() function.  
 The third parameter is the RCChannel pointer.
 ```C++
-RCChannel rc(RC_PIN /* Change this to the pin you want to use */, rcIRQ, rcPtr);
+RCChannel rc(RC_PIN /* Change this to the pin you want to use */, rcIRQ, &rcPtr);
 ```
 More parameters are available and are detailed in the [Functions Page](Functions)  
   
